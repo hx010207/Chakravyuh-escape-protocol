@@ -1,46 +1,39 @@
-# CHAKRAVYUH: THE ESCAPE PROTOCOL
+# CHAKRAVYUH: THE ESCAPE PROTOCOL - WEB PORTAL
 
-A high-conversion, immersive web experience for the Chakravyuh cybersecurity event, featuring a Cyber-Noir aesthetic, interactive 3D elements, and terminal-style interfaces.
+This is the official registration portal for the Chakravyuh cybersecurity event at Jain University.
 
 ## Features
 
-- **Visual Atmosphere**: Neon Green (#00FF41) on Black (#000000) theme, Binary Rain backdrop, Glitch text effects.
-- **Hero Section**: Interactive 3D Chakravyuh Maze with parallax effect and countdown timer.
-- **Navigation**: Sticky Terminal-Style Navbar.
-- **Track Cards**: 3D Glassmorphism cards for CTF, Hackathon, and Workshops.
-- **Registration Portal**: Dynamic form with fee logic (Jain University waiver).
-- **Hackathon Portal**: Terminal-style interface with phase tracking and file upload simulation.
-- **CTF Arena**: Live leaderboard and Auction teaser.
-- **Strategic Auction**: Login simulation and Intelligence Market interface.
+- **Home Page**: Event description, prize pool, and sponsors.
+- **Registration Page**: Team registration with dynamic fee calculation based on institution and track selection.
+- **Visuals**: Cyber-Noir theme (Pure Black & Neon Green) with interactive Binary Rain background.
 
-## Tech Stack
+## Technology Stack
 
-- **React** (Vite)
-- **Tailwind CSS** (Custom theme configuration)
-- **Framer Motion** (Transitions)
-- **React Router** (Navigation)
-- **Google Fonts** (Orbitron, JetBrains Mono, VT323, Share Tech Mono)
-- **Material Icons**
+- React
+- Vite
+- Tailwind CSS
 
 ## Getting Started
 
-1.  Install dependencies:
+1.  **Install Dependencies**:
     ```bash
     npm install
     ```
 
-2.  Run the development server:
+2.  **Run Development Server**:
     ```bash
     npm run dev
     ```
 
-3.  Build for production:
+3.  **Build for Production**:
     ```bash
     npm run build
     ```
 
-## Project Structure
+## Registration Logic
 
-- `src/components`: Reusable UI components (GlassCard, GlitchText, Navbar, Footer, BinaryRain).
-- `src/pages`: Page views (Home, Registration, Hackathon, CTF Arena, Auction, Workshop).
-- `src/index.css`: Global styles and animations.
+- **Jain University**: Fee is waived (₹0).
+- **External Participants**:
+    - Single Track: ₹200
+    - Combo Pack: ₹350
