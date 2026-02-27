@@ -1,7 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
 
-const GlassCard = ({ children, className, border = true }) => {
+const GlassCard = ({ children, className }) => {
     return (
         <div
             className={clsx(

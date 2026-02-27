@@ -16,7 +16,7 @@ const Navbar = () => {
                 </nav>
 
                 <NavLink to="/register">
-                    <button className="bg-primary text-black px-5 py-2 font-display font-bold text-xs hover:bg-white hover:text-black transition-all shadow-[0_0_15px_rgba(0,255,65,0.4)] hover:shadow-[0_0_25px_rgba(0,255,65,0.6)] uppercase tracking-wider">
+                    <button className="bg-primary text-black px-5 py-2 font-display font-bold text-xs hover:bg-white hover:text-black transition-all shadow-[0_0_15px_rgba(0,255,65,0.4)] hover:shadow-[0_0_25px_rgba(0,255,65,0.6)] uppercase tracking-wider rounded-none">
                         [REGISTER]
                     </button>
                 </NavLink>
