@@ -24,7 +24,7 @@ const Home = () => {
 
                 <div className="flex flex-col md:flex-row gap-6 justify-center pt-8">
                     <Link to="/register">
-                        <button className="bg-primary text-black px-12 py-4 font-display font-black text-lg hover:bg-white transition-all shadow-[0_0_20px_rgba(0,255,65,0.4)] uppercase tracking-widest border border-transparent hover:border-black">
+                        <button className="bg-primary text-black px-12 py-4 font-display font-black text-lg hover:bg-white transition-all shadow-[0_0_20px_rgba(0,255,65,0.4)] uppercase tracking-widest border border-transparent hover:border-black rounded-none">
                             REGISTER NOW
                         </button>
                     </Link>

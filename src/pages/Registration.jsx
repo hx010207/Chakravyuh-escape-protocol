@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import GlassCard from '../components/GlassCard';
 import GlitchText from '../components/GlitchText';
 
@@ -12,26 +12,12 @@ const Registration = () => {
         track: 'single' // single or combo
     });
 
-    const [fee, setFee] = useState(0);
+    const fee = formData.college === 'jain' ? 0 : (formData.track === 'combo' ? 350 : 200);
 
     const handleInputChange = (e) => {
         const { name, value } = e.target;
         setFormData(prev => ({ ...prev, [name]: value }));
     };
-
-    useEffect(() => {
-        let newFee = 0;
-        if (formData.college === 'jain') {
-            newFee = 0;
-        } else {
-            if (formData.track === 'combo') {
-                newFee = 350;
-            } else {
-                newFee = 200;
-            }
-        }
-        setFee(newFee);
-    }, [formData]);
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -127,7 +113,7 @@ const Registration = () => {
                         <div>
                             <label className="block text-xs uppercase tracking-widest mb-2 opacity-60 text-primary font-mono">Track Selection</label>
                             <div className="flex gap-4">
-                                <label className={`flex-1 p-4 border cursor-pointer transition-colors ${formData.track === 'single' ? 'bg-primary/20 border-primary' : 'bg-black border-primary/50 hover:bg-primary/10'}`}>
+                                <label className={`flex-1 p-4 border cursor-pointer transition-colors rounded-none ${formData.track === 'single' ? 'bg-primary/20 border-primary' : 'bg-black border-primary/50 hover:bg-primary/10'}`}>
                                     <input
                                         type="radio"
                                         name="track"
@@ -139,7 +125,7 @@ const Registration = () => {
                                     <span className="block text-center font-display font-bold text-white uppercase tracking-wider">Single Track</span>
                                     <span className="block text-center text-xs text-primary mt-1 font-mono">₹200</span>
                                 </label>
-                                <label className={`flex-1 p-4 border cursor-pointer transition-colors ${formData.track === 'combo' ? 'bg-primary/20 border-primary shadow-[0_0_10px_rgba(0,255,65,0.2)]' : 'bg-black border-primary/50 hover:bg-primary/10'}`}>
+                                <label className={`flex-1 p-4 border cursor-pointer transition-colors rounded-none ${formData.track === 'combo' ? 'bg-primary/20 border-primary shadow-[0_0_10px_rgba(0,255,65,0.2)]' : 'bg-black border-primary/50 hover:bg-primary/10'}`}>
                                     <input
                                         type="radio"
                                         name="track"
@@ -175,7 +161,7 @@ const Registration = () => {
                     <p className="text-center p-4">
                         &lt;!-- Replace this src with actual Google Form embed link --&gt;<br/>
                         [GOOGLE FORM PLACEHOLDER CONTAINER]<br/>
-                        iframe src="..." width="100%" height="100%"
+                        iframe src=&quot;...&quot; width=&quot;100%&quot; height=&quot;100%&quot;
                     </p>
                     {/* Placeholder for iframe structure */}
                     <div className="absolute inset-0 pointer-events-none opacity-10 bg-[linear-gradient(45deg,transparent_25%,rgba(0,255,65,0.2)_50%,transparent_75%,transparent_100%)] bg-[length:20px_20px]"></div>
